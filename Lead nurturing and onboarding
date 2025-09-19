@@ -1,0 +1,10 @@
+Designed and implemented a lead nurturing automation flow using Make (Integromat).
+
+Integrated Google Forms, Google Sheets, Pipedrive, and WhatsApp to streamline the entire process.
+
+Automated workflow:
+• Lead submission via Google Form → stored in Google Sheets → synced to Pipedrive.
+• Instant WhatsApp welcome message sent automatically.
+• Scheduled follow-up WhatsApp message after 2 days.
+
+Result: eliminated manual data entry, reduced response delays, and ensured no leads were missed.
